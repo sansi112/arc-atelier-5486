@@ -1,0 +1,321 @@
+{
+  "project": "Arc",
+  "url": "https://github.com/sansi112/arc-atelier-5486/releases/download/v1.0/",
+  "parts": [
+    {
+      "name": "Arc_Film.zip",
+      "bytes": 24355867,
+      "sha256": "db8c686be1160f229449444129e80b34b040ae1c5ac1638231c4602b2ae4830b"
+    },
+    {
+      "name": "Arc_Project.zip",
+      "bytes": 6959155,
+      "sha256": "cb1daebefa07477eed07a8d2712080d77dfe810b9b3197c1c51169e818fddd5a"
+    },
+    {
+      "name": "Arc_Review.zip",
+      "bytes": 8209832,
+      "sha256": "3ca1058567465d17a828da4aa24ffb73edccf94f2e168e751a2b1c50f1b6d918"
+    },
+    {
+      "name": "Arc_SH01_0001-0012.zip",
+      "bytes": 17745059,
+      "sha256": "8c368be0cbb4ad9533031de4eaf5b9dd0d45806ee8133fd1d1a6f49124df25c5"
+    },
+    {
+      "name": "Arc_SH01_0013-0024.zip",
+      "bytes": 17495160,
+      "sha256": "7f965763b2b89f60ed65f355330f556b8b20c3acd286e272e5c8cf321035f885"
+    },
+    {
+      "name": "Arc_SH01_0025-0036.zip",
+      "bytes": 17384375,
+      "sha256": "1dbdf4d980149c6c90f20e79d3443251d863b64eaea1816ce19e85130b2aab82"
+    },
+    {
+      "name": "Arc_SH01_0037-0048.zip",
+      "bytes": 16587086,
+      "sha256": "aaa921788919406b9d53c44b17a08d3ac4709c3ba7e37d2138d147ef38556685"
+    },
+    {
+      "name": "Arc_SH01_0049-0060.zip",
+      "bytes": 15488760,
+      "sha256": "3c56ffe5c3873e38cb2245f8506838b60df42a501545c152f32e867a4104bd98"
+    },
+    {
+      "name": "Arc_SH01_0061-0072.zip",
+      "bytes": 14600771,
+      "sha256": "9c52f6f5b77f476605a21ba4bd30674d93354b7771e97198fd2b260420248ccc"
+    },
+    {
+      "name": "Arc_SH01_0073-0084.zip",
+      "bytes": 13907417,
+      "sha256": "cff0a8de0500c7f7bf95ea11ca4f7ef8d1b00202a2407fe7fc46c78ecd7fe72e"
+    },
+    {
+      "name": "Arc_SH01_0085-0096.zip",
+      "bytes": 13772925,
+      "sha256": "3de8ee26efb8e6ca2c84acbf7292029d2c4cb0ce7d5e13c2354b84460618321c"
+    },
+    {
+      "name": "Arc_SH01_0097-0108.zip",
+      "bytes": 14834351,
+      "sha256": "5b8d05209e9f065a596c55a69d836831a40630753993a950cb6371d3be20ab10"
+    },
+    {
+      "name": "Arc_SH01_0109-0120.zip",
+      "bytes": 15647114,
+      "sha256": "4b2f9d227ef0ff9815af5f7222e60789d8b06870f247653d101ea33875fc5e92"
+    },
+    {
+      "name": "Arc_SH01_0121-0132.zip",
+      "bytes": 15520258,
+      "sha256": "1407053e0580c807f2bd424cf6b28047eb8693b6b30159353046dd31269878ad"
+    },
+    {
+      "name": "Arc_SH01_0133-0144.zip",
+      "bytes": 15280095,
+      "sha256": "a8d60d272448d2109337392b99eac214b4aa4254358dc4d7c1425d29fc7591bb"
+    },
+    {
+      "name": "Arc_SH01_0145-0156.zip",
+      "bytes": 14971054,
+      "sha256": "502e0318fb34e45559e6d66cf88fd44b7b74781817a193445e81b546d82ac7dc"
+    },
+    {
+      "name": "Arc_SH01_0157-0168.zip",
+      "bytes": 14450562,
+      "sha256": "7bbc694b469b595ec7864bbaaa911591dfda7f9a3f92a9e3f43592bbec4afcac"
+    },
+    {
+      "name": "Arc_SH01_0169-0180.zip",
+      "bytes": 13477307,
+      "sha256": "c341f6b6a034501c37e00b4f359b0932027a473c918b76004b581a69485e399f"
+    },
+    {
+      "name": "Arc_SH01_0181-0192.zip",
+      "bytes": 12357804,
+      "sha256": "a8c1c429486631c7dda57ed6906be921e958ed3a4ee46c0d76f418a42c64087b"
+    },
+    {
+      "name": "Arc_SH01_0193-0204.zip",
+      "bytes": 12514290,
+      "sha256": "dc03ee17e3becec9ac3c87cb5afa016ea45e0e79c455847261f1d120620d2219"
+    },
+    {
+      "name": "Arc_SH01_0205-0216.zip",
+      "bytes": 12774421,
+      "sha256": "92a9fb956381635d26ffd041e9fc8ba32475c3b5c545cb61403053d64a555c31"
+    },
+    {
+      "name": "Arc_SH01_0217-0228.zip",
+      "bytes": 12783725,
+      "sha256": "a999e3e1b1c0319c305d0eaadda057ce16338c0e58816c2b7cfe97333e92a516"
+    },
+    {
+      "name": "Arc_SH01_0229-0240.zip",
+      "bytes": 12702600,
+      "sha256": "166bd7cc82075bc69b3268991b6e3c32180b4613cfc9cc7ff214598414a46d9b"
+    },
+    {
+      "name": "Arc_SH02_0001-0012.zip",
+      "bytes": 12310376,
+      "sha256": "9b80278b5abe746e2ebd1b2f1bae5806be05d406c1f0285273ee6823891436d8"
+    },
+    {
+      "name": "Arc_SH02_0013-0024.zip",
+      "bytes": 12817584,
+      "sha256": "b473ccd514c20ddedaae218833515ddbbe0cc0b7c4c798d7e08b2a20496f8f66"
+    },
+    {
+      "name": "Arc_SH02_0025-0036.zip",
+      "bytes": 13756581,
+      "sha256": "fb6bb543a78010dfced64cfa9d17bb747f05105fc7995cd2dcbd17273bb09473"
+    },
+    {
+      "name": "Arc_SH02_0037-0048.zip",
+      "bytes": 14784413,
+      "sha256": "38b8ce56e1ff8bfc3967e4a7fc872e790851c30d0b6c1f9603404158fe991e16"
+    },
+    {
+      "name": "Arc_SH02_0049-0060.zip",
+      "bytes": 15556084,
+      "sha256": "ab39a22cfff28685b9cbf753ef11f044c1835072b9f22ca0f489bc6a3d41110f"
+    },
+    {
+      "name": "Arc_SH02_0061-0072.zip",
+      "bytes": 15812734,
+      "sha256": "2c29d1de26d4066b4b66a03adae4540e9bb9760c8f950fdc20d9b9b32fb58a6b"
+    },
+    {
+      "name": "Arc_SH02_0073-0084.zip",
+      "bytes": 15640533,
+      "sha256": "0f585f8950dca945d7d83af246b05b95b9da1c190b306f062d1963ee43a5439b"
+    },
+    {
+      "name": "Arc_SH02_0085-0096.zip",
+      "bytes": 15574821,
+      "sha256": "f5c182474a22b28cf83b7c8e1152787a893b69cf855ea7a7ddb4ec47f4f72f24"
+    },
+    {
+      "name": "Arc_SH02_0097-0108.zip",
+      "bytes": 15094066,
+      "sha256": "ebc952e37673d5560a73064f2141cded3e8d3e1f04c0eee68f581dca0e57e925"
+    },
+    {
+      "name": "Arc_SH02_0109-0120.zip",
+      "bytes": 13151322,
+      "sha256": "6ed8b45474eb312fb1c95220d6b5540aad5925264ddd406195db10440ac2877a"
+    },
+    {
+      "name": "Arc_SH02_0121-0132.zip",
+      "bytes": 10681839,
+      "sha256": "a6e2557d14a7333cecccec1e231a201bb8eecacbf8d1819f72cc69fdb8460cfe"
+    },
+    {
+      "name": "Arc_SH02_0133-0144.zip",
+      "bytes": 10111733,
+      "sha256": "b42c24974b775d6ca5345d3274c0671572518468f4b35257099735f0c17f97b6"
+    },
+    {
+      "name": "Arc_SH02_0145-0156.zip",
+      "bytes": 10660091,
+      "sha256": "d88ab60763cdf86273a818fd0504bd51d6937fe7f532bd4742cab17dc9c4d412"
+    },
+    {
+      "name": "Arc_SH02_0157-0168.zip",
+      "bytes": 10790821,
+      "sha256": "edacf3efd395ce2d179435afc59cd60691e78fdab0422858b815d42d245bf3c0"
+    },
+    {
+      "name": "Arc_SH02_0169-0180.zip",
+      "bytes": 9675344,
+      "sha256": "a8f4cdad86e67edd685c1e2d9c7390e416b8b37bbef7166a1621ccf8d7bab6fe"
+    },
+    {
+      "name": "Arc_SH02_0181-0192.zip",
+      "bytes": 9527027,
+      "sha256": "cdc72042f9e885739a49b5107a8846d973da31c2c940523af9344d7293c07ff1"
+    },
+    {
+      "name": "Arc_SH02_0193-0204.zip",
+      "bytes": 9506013,
+      "sha256": "12a4f9ebff3362d3f8065d05400e9c4946cc7026e1b5bf07e0c6b48edf76cd86"
+    },
+    {
+      "name": "Arc_SH02_0205-0216.zip",
+      "bytes": 9868070,
+      "sha256": "473db6626f7024e1f10ae699b712353582bfb48b2938f6f295ebceb2e6529698"
+    },
+    {
+      "name": "Arc_SH02_0217-0228.zip",
+      "bytes": 9864638,
+      "sha256": "d1d2e5f50a2d5274b11a5c3350adf2541f7aef6077985af06ee090e3ffad4a92"
+    },
+    {
+      "name": "Arc_SH02_0229-0240.zip",
+      "bytes": 9819562,
+      "sha256": "157d08aa9651775018b4f7847632a9fd387a0f05a9ed590e653c41b69526fd3f"
+    },
+    {
+      "name": "Arc_SH03_0001-0012.zip",
+      "bytes": 10572106,
+      "sha256": "5d1ebb56044de38eba4864f2beba5e6da745643dcf82443cef3e469a9c439acb"
+    },
+    {
+      "name": "Arc_SH03_0013-0024.zip",
+      "bytes": 10425609,
+      "sha256": "6a2c28a28446d474640351f5222020bffb2f124a8e800e126636d044d00b20d5"
+    },
+    {
+      "name": "Arc_SH03_0025-0036.zip",
+      "bytes": 10281274,
+      "sha256": "9881ccb777658ce25dc2be985d9163a02c3233848dbe11fff7b89bc0bf371978"
+    },
+    {
+      "name": "Arc_SH03_0037-0048-c501ca81.zip",
+      "bytes": 10223521,
+      "sha256": "c501ca84805bb2642e72941b194c72218f49ead2ed9e562e37858966d33fd182"
+    },
+    {
+      "name": "Arc_SH03_0049-0060.zip",
+      "bytes": 10148325,
+      "sha256": "3bd46d2d739a2663e30ee0cd7c1231d0a647a28dc5f6bfc02b1179e3797d02e2"
+    },
+    {
+      "name": "Arc_SH03_0061-0072-d4c2fb61.zip",
+      "bytes": 10092290,
+      "sha256": "d4c2fb6ceb8fcd9147b6083bfca7f705c212ae1c744f6db4dd4f63e94a519103"
+    },
+    {
+      "name": "Arc_SH03_0073-0084.zip",
+      "bytes": 10160264,
+      "sha256": "9335121df31d0dcb7ec50d88577d11439f8649b4cb83e26ca96d41aa8f500a15"
+    },
+    {
+      "name": "Arc_SH03_0085-0096.zip",
+      "bytes": 10186477,
+      "sha256": "3ce478b0f539164f42137afee7323214920654ea3971231677de95a60a28e10b"
+    },
+    {
+      "name": "Arc_SH03_0097-0108.zip",
+      "bytes": 10236693,
+      "sha256": "0c91ffb8dcd711dfc327a4382e36657432e9d788563e8c1945acc7de993ca29a"
+    },
+    {
+      "name": "Arc_SH03_0109-0120.zip",
+      "bytes": 10105054,
+      "sha256": "6acbc5d2471c7740875d99b3e59765403b95ab051cb1521fc834e015f21a44e0"
+    },
+    {
+      "name": "Arc_SH03_0121-0132-a0247f02.zip",
+      "bytes": 9626062,
+      "sha256": "a0247f03a0cc3af38fe809c7aa4994b1af9ad2a2bdc6ac44461f75a3916a8a3e"
+    },
+    {
+      "name": "Arc_SH03_0133-0144.zip",
+      "bytes": 9568322,
+      "sha256": "6adc9fdae9c10d8e4c89334147b4529f3e024a0340ce232ad6927c1b5c66f963"
+    },
+    {
+      "name": "Arc_SH03_0145-0156.zip",
+      "bytes": 9788771,
+      "sha256": "c78b7551b78099466534bdce0dd73a3fd53d91ad670ad434347b6c822ea71470"
+    },
+    {
+      "name": "Arc_SH03_0157-0168.zip",
+      "bytes": 9966870,
+      "sha256": "70bd1d3205639a1e7eb613ec88da556c5ff94c3754d88f81fcb039887470bda9"
+    },
+    {
+      "name": "Arc_SH03_0169-0180.zip",
+      "bytes": 10067727,
+      "sha256": "37ac0304f82f89d1ea677aded54cb0f5d8bee0864287ba52e7a187b51a530d7e"
+    },
+    {
+      "name": "Arc_SH03_0181-0192.zip",
+      "bytes": 10124811,
+      "sha256": "9e11daa104d8d371c4b8a3ac2f8566524866c4640c259a332775c267a1db6c3d"
+    },
+    {
+      "name": "Arc_SH03_0193-0204.zip",
+      "bytes": 10161719,
+      "sha256": "8330358c9ca10e336712c9c710f55b9564aa28712b1b93e2936ebb0de1b8720f"
+    },
+    {
+      "name": "Arc_SH03_0205-0216.zip",
+      "bytes": 10170520,
+      "sha256": "314fcdd500f4b2182f6102f567897c66e9ca2caa8d79ebb416ff76fd0e67ab7a"
+    },
+    {
+      "name": "Arc_SH03_0217-0228.zip",
+      "bytes": 10088611,
+      "sha256": "1339f978e6d8b9ee9bccde8e385675094694eab461593aa4631e75426ef48212"
+    },
+    {
+      "name": "Arc_SH03_0229-0240.zip",
+      "bytes": 10057147,
+      "sha256": "793da6fe301c4f7e6ba2bc61241a8d37fe0651980ee3119982a6e5c877aee81f"
+    }
+  ]
+}

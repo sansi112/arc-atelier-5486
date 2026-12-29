@@ -1,0 +1,4 @@
+﻿shot,start_frame,end_frame,local_in,local_out,start_tc,end_tc,seconds,project,sequence,preview,contact,action
+SH01,1,240,1,240,00:00:00:00,00:00:09:23,10,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,低机位扫过前沿和转轴，右侧机械手握住合盖的笔记本，提起并转向。
+SH02,241,480,1,240,00:00:10:00,00:00:19:23,10,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,脚垫落台后松开，屏幕绕铰链打开并唤醒。操作手将指尖落到触控板上。
+SH03,481,720,1,240,00:00:20:00,00:00:29:23,10,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,指尖向左滑动，页面从山间日出切换到月夜，页码更新到 02。指尖抬起退场，镜头回到整机。
